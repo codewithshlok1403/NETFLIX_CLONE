@@ -14,7 +14,7 @@ Stream on multiple devices (phones, tablets, laptops, TVs).
 Kids profiles with child-friendly content.
 FAQ Section: A dedicated FAQ section with common queries.
 Footer with Contact Information: Includes a footer with additional links to FAQs, help center, and more.
-Technologies Used:
+Technologies Used:--
 HTML5: For structuring the content.
 CSS3: For styling the layout, including responsive design techniques
 How to Use:-
